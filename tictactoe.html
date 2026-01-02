@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic Tac Toe Game</title>
+  <link rel="stylesheet" href="tictactoe_styles.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Tic Tac Toe 🎯</h1>
+    
+    <!-- Game Mode Selection -->
+    <div class="mode-selection">
+      <button id="humanVsHumanBtn" class="btn btn-mode active">Human vs Human</button>
+      <button id="humanVsAIBtn" class="btn btn-mode">Human vs AI</button>
+    </div>
+
+    <!-- Game Status -->
+    <div class="game-status">
+      <p id="statusText">Player X's Turn</p>
+      <p id="playerIndicator">🔵 Player X</p>
+    </div>
+
+    <!-- Game Board -->
+    <div class="game-board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <!-- Control Buttons -->
+    <div class="controls">
+      <button id="resetBtn" class="btn btn-primary">New Game</button>
+      <button id="undoBtn" class="btn btn-secondary">Undo</button>
+    </div>
+
+    <!-- Win/Draw Message -->
+    <div id="resultModal" class="modal hidden">
+      <div class="modal-content">
+        <h2 id="resultText"></h2>
+        <button id="playAgainBtn" class="btn btn-primary">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="tictactoe_script.js" defer></script>
+</body>
+</html>
